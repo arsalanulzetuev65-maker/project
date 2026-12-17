@@ -7,11 +7,11 @@
 
 ## Ссылка на сайт
 
-https://ВАШ-ПРОЕКТ.netlify.app  ← вставьте сюда ссылку после деплоя
+https://app.netlify.com/projects/project-kd5s/overview
 
 ## Ссылка на репозиторий
 
-[https://github.com/arsalanulzetuev65-maker/project]
+https://github.com/arsalanulzetuev65-maker/project
 
 ## Возможности
 
