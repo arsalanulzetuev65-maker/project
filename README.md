@@ -11,7 +11,7 @@ https://ВАШ-ПРОЕКТ.netlify.app  ← вставьте сюда ссыл�
 
 ## Ссылка на репозиторий
 
-https://github.com/ВАШ-ЛОГИН/series-list
+[https://github.com/arsalanulzetuev65-maker/project]
 
 ## Возможности
 
@@ -39,7 +39,7 @@ https://github.com/ВАШ-ЛОГИН/series-list
 Клонируйте репозиторий и откройте `index.html` в браузере:
 
 ```bash
-git clone https://github.com/ВАШ-ЛОГИН/series-list.git
+git clone https://github.com/arsalanulzetuev65-maker/project
 cd series-list
 # откройте index.html двойным щелчком или через Live Server
 ```
